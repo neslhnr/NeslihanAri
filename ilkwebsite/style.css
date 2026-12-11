@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #E2E8F0;
+}
+
+body {
+    background-color: #0F172A;
+    font-family: sans-serif;
+}
+
+/* Üst Menü ve Logo Alanı */
+.ust-menu {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #0F172A;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 15px 30px;
+}
+
+.logo {
+    height: 100px;
+    width: auto;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: #f9bde1;
+}
+
+.icerik {
+    padding: 30px;
+    max-width: 450px; 
+}
+
+.icerik h1 {
+    margin-bottom: 15px;
+    font-style: italic;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+}
+
+.icerik p {
+    line-height: 1.6;
+}
+
+.foto {
+    width: 180px;
+    height: auto;
+    position: absolute;
+    top: 100px;
+    left: 500px;
+}
+html {
+    scroll-behavior: smooth;
+}
+.bolum 
+{
+    padding: 30px;
+    max-width: 450px; 
+    scroll-margin-top: 80px;
+
+}
+.button {
+    display: inline-block;
+    margin-top: 15px;             /* Üstteki yazıya yapışmaması için boşluk */
+    padding: 12px 24px;
+    background-color: #274068;
+    color: #E2E8F0;               /* Koyu zeminde net okunan açık yazı rengi */
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid #3b5d94;    /* Tarayıcının kaba gri çerçevesini siler */
+    border-radius: 8px;
+    cursor: pointer;              /* Üzerine gelince tıklanabilir el işareti çıkar */
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: #35558a;
+    border-color: #f9bde1;       
+    transform: translateY(-2px);  
+    box-shadow: 0 5px 15px rgba(249, 189, 225, 0.2);
+}
+.icerik {
+    min-height: 100vh;       
+    padding: 30px;
+    scroll-margin-top: 80px; 
+}
+
