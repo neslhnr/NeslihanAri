@@ -3,40 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>İlk Web Sitem</title>
+    <title>Neslihan Arı | Portfolyo</title>
+    <link rel="icon" type="image/png" href="logo.png">
     <link rel="stylesheet" href="style.css">
+    <script src="nav-snow.js" defer></script>
 </head>
 <body>
 
-   
-    <header class="ust-menu">
-        <img src="logo.png" alt="Logo" class="logo">
+    <!-- Saydam Üst Menü -->
+    <header class="ust-menu" id="site-navbar">
+        <canvas id="nav-snow" aria-hidden="true"></canvas>
+
+        <a href="#hakkimda" class="logo-alani">
+            <img src="logo.png" alt="Logo" class="logo">
+            <span class="logo-yazi">Neslihan Arı</span>
+        </a>
+
         <nav class="navbar">
             <ul>
-                <li><a href="#anasayfa">Ana Sayfa</a></li>
-                <li><a href="#ozellikler">Özellikler</a></li>
-                <li><a href="#hakkimizda">Hakkımızda</a></li>
+                <li><a href="#projeler">Projeler</a></li>
+                <li><a href="#deneyim">Deneyim</a></li>
+                <li><a href="#yetenekler">Yetenekler</a></li>
                 <li><a href="#iletisim">İletişim</a></li>
             </ul>
         </nav>
     </header>
 
-    <section id="anasayfa" class="icerik">
-        <h1>Siteme Hoş Geldiniz</h1>
-        <p>Bu benim ilk web sitem. Burada HTML ve CSS kullanarak basit bir web sayfası oluşturdum.</p>
-    </main>
-    <section id="hakkimizda" class="bolum">
-        <h2>Web Tasarım</h2>
-        <p> modern ve kullanıcı dostu web arayüzü.</p>
+    <!-- GİRİŞ / HAKKIMDA BÖLÜMÜ -->
+    <section id="hakkimda" class="bolum giris-bolumu">
+        <div class="giris-icerik">
+            <div class="giris-metin">
+                <p class="ust-etiket">MERHABA, BEN</p>
+                <h1>Neslihan Arı</h1>
+                <p class="aciklama">
+                    Eskişehir Osmangazi Üniversitesi Matematik ve Bilgisayar Bilimleri öğrencisiyim.
+                    Web geliştirme alanında kendimi geliştiriyor, modern ve sade arayüzler tasarlıyorum.
+                </p>
+
+                <div class="sosyal-medya">
+                    <a href="https://github.com/neslhnr" target="_blank" rel="noopener noreferrer" class="sosyal-buton">GitHub</a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="sosyal-buton">LinkedIn</a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="sosyal-buton">Instagram</a>
+                </div>
+            </div>
+
+            <div class="giris-gorsel">
+                <img src="kedi.png" alt="Neslihan Arı Fotoğraf" class="foto">
+            </div>
+        </div>
     </section>
+
+    <!-- PROJELER BÖLÜMÜ -->
+    <section id="projeler" class="bolum">
+        <h2>Projelerim</h2>
+        <div class="proje-listesi">
+            <div class="proje-karti">
+                <h3>Kişisel Portfolyo Sitem</h3>
+                <p>Bu benim ilk web sitem. HTML ve CSS kullanarak sıfırdan tasarladım ve GitHub üzerinde yayınladım.</p>
+                <div class="etiketler">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>GitHub</span>
+                </div>
+            </div>
+
+            <div class="proje-karti">
+                <h3>Yeni Proje (Yakında)</h3>
+                <p>Üzerinde çalıştığım yeni web pratikleri ve tasarımlar çok yakında burada yer alacak.</p>
+                <div class="etiketler">
+                    <span>Geliştiriliyor</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DENEYİM / ÖZGEÇMİŞ BÖLÜMÜ -->
+    <section id="deneyim" class="bolum">
+        <h2>Özgeçmiş & Eğitim</h2>
+        <div class="timeline">
+            <div class="timeline-oge">
+                <div class="timeline-nokta"></div>
+                <div class="timeline-icerik">
+                    <span class="tarih">2025 - Devam Ediyor</span>
+                    <h3>Eskişehir Osmangazi Üniversitesi</h3>
+                    <p>Matematik ve Bilgisayar Bilimleri Lisans Programı</p>
+                </div>
+            </div>
+
+            <div class="timeline-oge">
+                <div class="timeline-nokta"></div>
+                <div class="timeline-icerik">
+                    <span class="tarih">2026</span>
+                    <h3>Web Geliştirmeye Başlangıç</h3>
+                    <p>HTML, CSS temellerini öğrenerek ilk kişisel portfolyo sitemi oluşturdum.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YETENEKLER BÖLÜMÜ -->
+    <section id="yetenekler" class="bolum">
+        <h2>Yetenekler</h2>
+        <div class="yetenek-listesi">
+            <div class="yetenek-kutusu">HTML5</div>
+            <div class="yetenek-kutusu">CSS3</div>
+            <div class="yetenek-kutusu">C#</div>
+            <div class="yetenek-kutusu">Python</div>
+            <div class="yetenek-kutusu">UI Tasarım</div>
+        </div>
+    </section>
+
+    <!-- İLETİŞİM BÖLÜMÜ -->
     <section id="iletisim" class="bolum">
         <h2>İletişim</h2>
-        <p>Bize ulaşmak için iletişim formunu doldurabilirsiniz.</p>
-        <button class="button">İletişim formu</button>
+        <div class="iletisim-kutu">
+            <div class="mail-alani">
+                <a href="mailto:neslihanecemari@gmail.com" class="mail-ikon-buton" title="Mail Gönder">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail preview-icon">
+                        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/>
+                        <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    </svg>
+                </a>
+                <span class="mail-metin">neslihanecemari@gmail.com</span>
+            </div>
+        </div>
     </section>
-
-
-    <img src="kedi.png" alt="Fotoğraf" class="foto">
 
 </body>
 </html>
